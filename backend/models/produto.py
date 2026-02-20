@@ -14,7 +14,7 @@ class Produto(Base):
     preco_custo = Column(Float, default=0.0)
     preco_venda = Column(Float, default=0.0)
     ativo = Column(Boolean, default=True)
-    imagem_url = Column(String, nullable=True) # Novo campo para foto
+    imagem_url = Column(String, nullable=True) 
 
     categoria_id = Column(Integer, ForeignKey("categorias.id"))
     categoria = relationship("Categoria", back_populates="produtos")

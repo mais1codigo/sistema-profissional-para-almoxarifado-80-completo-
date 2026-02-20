@@ -9,7 +9,7 @@ class Movimentacao(Base):
 
     id = Column(Integer, primary_key=True, index=True)
     produto_id = Column(Integer, ForeignKey("produtos.id"))
-    tipo = Column(String, nullable=False) # 'entrada' ou 'saida'
+    tipo = Column(String, nullable=False)
     quantidade = Column(Integer, nullable=False)
     observacao = Column(String, default="")
     data = Column(DateTime, default=datetime.utcnow)

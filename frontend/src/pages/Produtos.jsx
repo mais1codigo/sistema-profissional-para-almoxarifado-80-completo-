@@ -1,12 +1,12 @@
-// ... (mantenha os imports)
+
 export default function Produtos() {
-  // ... (mantenha os estados)
+ 
 
   const handleSalvar = async (e) => {
     e.preventDefault();
     setLoading(true);
     try {
-      // Conversão de moeda brasileira para banco de dados
+     
       const dados = { 
         ...form, 
         preco_custo: parseFloat(String(form.preco_custo).replace(',', '.')), 
@@ -28,5 +28,5 @@ export default function Produtos() {
     } finally { setLoading(false); }
   };
 
-  // ... (resto do componente se mantém igual)
+ 
 }

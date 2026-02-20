@@ -11,7 +11,7 @@ app = FastAPI(title="ALMOX PRO")
 if not os.path.exists("uploads"): os.makedirs("uploads")
 app.mount("/uploads", StaticFiles(directory="uploads"), name="uploads")
 
-# CORS Corrigido para permitir o Vite
+
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["http://localhost:5173", "http://127.0.0.1:5173"],

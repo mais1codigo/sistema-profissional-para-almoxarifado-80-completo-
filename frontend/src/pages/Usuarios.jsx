@@ -23,7 +23,7 @@ export default function Usuarios() {
     e.preventDefault();
     setLoading(true);
     try {
-      // Usamos a rota pública /usuarios/ para cadastrar novos membros
+
       await api.post('/usuarios/', novoUser);
       alert("Usuário cadastrado com sucesso!");
       setIsModalOpen(false);
